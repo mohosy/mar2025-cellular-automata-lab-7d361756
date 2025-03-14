@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cellular Automata Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Cellular Automata Lab</h1>
+    <p>Conway's Game of Life in the browser.</p>
+
+    <div class="toolbar">
+      <button id="step">step</button>
+      <button id="run">run</button>
+      <button id="stop">stop</button>
+      <button id="random">random</button>
+      <button id="clear">clear</button>
+      <label>
+        Speed
+        <input id="speed" type="range" min="50" max="600" step="10" value="180" />
+      </label>
+    </div>
+
+    <canvas id="board" width="600" height="420"></canvas>
+
+    <p id="stats">Generation: 0 | Alive: 0</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
